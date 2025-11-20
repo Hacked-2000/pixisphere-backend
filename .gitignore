@@ -1,6 +1,10 @@
 node_modules/
 .env
-.env.*
+# allow .env.example (used for placeholders)
+# ignore other env variants specific to the environment
+.env.local
+.env.development
+.env.production
 dist/
 build/
 npm-debug.log*
